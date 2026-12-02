@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your Store | Cash on Delivery | Live Video Verification</title>
+<meta name="description" content="Pay when it arrives. Watch your order checked live on video before it ships.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="topbar"><div class="marquee"><div class="marquee-track" id="marquee"></div></div></div>
+
+<header class="head" id="head">
+  <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu"><span></span><span></span><span></span></button>
+  <a class="brand" href="#top"><span id="brandName">Your Store</span></a>
+  <nav class="nav" id="nav">
+    <a href="#categories">Categories</a><a href="#shop">Shop</a><a href="#verify">Video check</a><a href="#cod">COD</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a>
+  </nav>
+  <div class="head-tools">
+    <label class="search"><input id="search" type="search" placeholder="Search products" aria-label="Search products"></label>
+    <button class="icon-btn cart-btn" id="cartBtn" aria-label="Open cart">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></svg>
+      <span class="badge" id="cartCount">0</span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" id="hero">
+    <div class="slides" id="slides">
+      <article class="slide is-active"><h1 class="hero-title">Order now.<br><b>Pay at your door.</b></h1><div class="hero-img"><div class="ph" data-label="Hero photo 1"></div></div>
+        <div class="chamfer"><i class="ico"></i><p>Trending<br>new<br>collection</p><a class="pill dark" href="#shop">Shop now</a></div>
+        <div class="glass"><span class="num">#01</span><p>The latest picks,<br>paid on delivery.</p><h3>Everything checked<br>before it ships</h3><div class="glass-r"><b>Quality checked</b><span>We show every order on live video before dispatch.</span></div></div></article>
+      <article class="slide"><h1 class="hero-title">See it live.<br><b>Then decide.</b></h1><div class="hero-img"><div class="ph alt" data-label="Hero photo 2"></div></div>
+        <div class="chamfer"><i class="ico"></i><p>Live<br>video<br>check</p><a class="pill dark" href="#verify">How it works</a></div>
+        <div class="glass"><span class="num">#02</span><p>A real person shows<br>your exact item.</p><h3>Approve it,<br>or cancel free</h3><div class="glass-r"><b>No advance</b><span>Pay only when the parcel reaches you.</span></div></div></article>
+      <article class="slide"><h1 class="hero-title">Fast delivery.<br><b>Tracked always.</b></h1><div class="hero-img"><div class="ph alt2" data-label="Hero photo 3"></div></div>
+        <div class="chamfer"><i class="ico"></i><p>Cash<br>on<br>delivery</p><a class="pill dark" href="#cod">Why us</a></div>
+        <div class="glass"><span class="num">#03</span><p>Updates on WhatsApp<br>at every step.</p><h3>Order, verify,<br>receive</h3><div class="glass-r"><b>OTP verified</b><span>Your number is checked once, at checkout.</span></div></div></article>
+    </div>
+    <button class="arrow prev" id="prev" aria-label="Previous">‹</button>
+    <button class="arrow next" id="next" aria-label="Next">›</button>
+    <div class="dots" id="dots"></div>
+  </section>
+
+  <section class="strip reveal">
+    <div><b>COD</b><span>Pay on delivery</span></div>
+    <div><b>Live</b><span>Video verification</span></div>
+    <div><b>7 days</b><span>Easy exchange</span></div>
+    <div><b>Pan India</b><span>Tracked shipping</span></div>
+  </section>
+
+  <section class="sec" id="categories">
+    <h2 class="sec-title reveal">Shop by category</h2>
+    <div class="brands">
+      <div class="brands-l reveal"><div class="ph" data-label="Category photo"></div><div class="cats" id="cats"></div></div>
+      <div class="brands-r reveal" id="featured"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="shop">
+    <div class="sec-head reveal"><h2 class="sec-title">Special additions</h2>
+      <div class="filters" id="filters"></div></div>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>No products match your search.</p>
+  </section>
+
+  <section class="sec discover" id="discover">
+    <div class="disc-grid">
+      <div class="disc-a reveal"><div class="ph" data-label="Photo"></div></div>
+      <div class="disc-t reveal"><h2 class="sec-title left">Discover the latest</h2><p>See what is new in store this week. Every piece is checked by hand and shown to you on video before it leaves.</p><div class="rule"></div><p class="small">Trending now: watches, perfumes, shoes, sunglasses, purses and bags.</p><a class="link-u" href="#shop">Explore all &#8599;</a></div>
+      <div class="disc-b reveal"><div class="ph alt" data-label="Photo"></div></div>
+    </div>
+  </section>
+
+  <section class="sec" id="verify">
+    <h2 class="sec-title reveal">Live video verification</h2>
+    <p class="lead reveal">Not sure about the product? We show it to you on a live video call before we dispatch it.</p>
+    <ol class="steps">
+      <li class="reveal"><span>1</span><h3>Place your order</h3><p>Choose COD at checkout and tick the video check box.</p></li>
+      <li class="reveal"><span>2</span><h3>We message you</h3><p>You get a WhatsApp message with a time for the video call.</p></li>
+      <li class="reveal"><span>3</span><h3>Check it live</h3><p>See the exact piece, packed and labelled, on camera.</p></li>
+      <li class="reveal"><span>4</span><h3>Approve or cancel</h3><p>Happy? We ship it. Not happy? Cancel, no charge.</p></li>
+    </ol>
+    <div class="center reveal"><button class="btn" id="videoCta">Request a video check</button></div>
+  </section>
+
+  <section class="sec why" id="cod">
+    <h2 class="sec-title reveal">Why shop with us</h2>
+    <div class="why-grid">
+      <div class="card reveal"><h3>Cash on delivery</h3><p>No advance needed. Pay the delivery partner when the parcel reaches you.</p></div>
+      <div class="card reveal"><h3>Checked before dispatch</h3><p>Every order is inspected and packed with a photo record.</p></div>
+      <div class="card reveal"><h3>Order on WhatsApp</h3><p>Questions? Message us any time and a real person replies.</p></div>
+      <div class="card reveal"><h3>Simple exchange</h3><p>Wrong size or a fault? Tell us within 7 days.</p></div>
+    </div>
+    <div class="stats reveal"><div><b data-count="5000">0</b><span>Orders delivered</span></div><div><b data-count="98">0</b><span>% happy customers</span></div><div><b data-count="24">0</b><span>Hour dispatch</span></div></div>
+  </section>
+
+  <section class="sec duo" id="quality">
+    <h2 class="sec-title reveal">Quality you can see</h2>
+    <div class="duo-grid">
+      <div class="duo-a reveal"><div class="ph" data-label="Photo"></div></div>
+      <div class="duo-b reveal"><div class="ph alt" data-label="Photo"></div><div class="duo-t"><b>Latest trends</b><p>Check our new arrivals, picked every week and packed with a photo record. Ask us anything on WhatsApp.</p><a class="link-u" href="#faq">Read more</a></div></div>
+    </div>
+  </section>
+
+  <section class="sec" id="reviews">
+    <h2 class="sec-title reveal">Customer reviews</h2>
+    <div class="rv-top reveal">
+      <div class="rv-sum"><b id="rvAvg">0.0</b><div class="stars big" id="rvStars"></div><span id="rvCount"></span></div>
+      <div class="rv-bars" id="rvBars"></div>
+      <button class="btn" id="rvOpen" type="button">Write a review</button>
+    </div>
+    <div class="filters rv-filter reveal"><label>Show reviews for <select id="rvFilter"></select></label></div>
+    <div class="rv-list" id="rvList"></div>
+    <form class="rv-form" id="rvForm" novalidate hidden>
+      <h3>Share your experience</h3>
+      <label>Product<select name="product" id="rvProduct"></select></label>
+      <div class="rv-pick" id="rvPick" role="radiogroup" aria-label="Rating"></div><small class="rv-err" id="rvRateErr"></small>
+      <label>Your name<input name="name" maxlength="40" required autocomplete="name"><small></small></label>
+      <label>Your review<textarea name="text" rows="3" maxlength="400" required></textarea><small></small></label>
+      <button class="btn" type="submit">Post review</button>
+      <p class="note">Reviews are saved on this device until the store goes live.</p>
+    </form>
+  </section>
+
+  <section class="sec" id="faq">
+    <h2 class="sec-title reveal">Questions</h2>
+    <div class="faq">
+      <details class="reveal"><summary>How does cash on delivery work?</summary><p>You place the order with your name, phone and address. You pay the courier in cash when it arrives.</p></details>
+      <details class="reveal"><summary>What is the video verification?</summary><p>Before shipping we call you on WhatsApp video and show your exact item. You approve it first.</p></details>
+      <details class="reveal"><summary>How long does delivery take?</summary><p>Most orders arrive in 4 to 7 working days. You get tracking on WhatsApp.</p></details>
+      <details class="reveal"><summary>Can I exchange or return?</summary><p>Message us within 7 days of delivery with an unboxing video.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-grid">
+    <form class="news" id="news" novalidate><h4>Sign up for our newsletter</h4><div class="news-row"><input type="email" id="newsEmail" placeholder="Email address" aria-label="Email address"><button class="btn-sm dark" type="submit">Subscribe</button></div><p class="small" id="newsMsg">Get new arrivals and offers. Unsubscribe any time.</p></form>
+    <div><h4>Shop</h4><a href="#shop">Special additions</a><a href="#categories">Categories</a><a href="#reviews">Reviews</a></div>
+    <div><h4>Help</h4><a href="#verify">Video check</a><a href="#faq">FAQ</a><a href="#cod">COD info</a></div>
+    <div><h4>Contact</h4><a id="waLink" href="#" target="_blank" rel="noopener">WhatsApp us</a><p class="small">Mon to Sat, 10am to 8pm</p></div>
+  </div>
+  <p class="copy">© <span id="yr"></span> <span class="fname">Your Store</span>. All rights reserved.</p>
+</footer>
+
+<a class="wa-float" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg>
+</a>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Cart">
+  <div class="drawer-head"><h3>Your cart</h3><button class="icon-btn" id="closeCart" aria-label="Close">✕</button></div>
+  <div class="drawer-body" id="cartItems"></div>
+  <div class="drawer-foot">
+    <div class="row"><span>Subtotal</span><b id="subtotal">₹0</b></div>
+    <p class="note">Pay cash on delivery. Shipping calculated by the courier.</p>
+    <button class="btn block" id="checkoutBtn">Order with cash on delivery</button>
+  </div>
+</aside>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="modal-box">
+    <button class="icon-btn modal-x" id="closeModal" aria-label="Close">✕</button>
+    <form id="orderForm" novalidate>
+      <h3 id="mTitle">Cash on delivery order</h3>
+      <div class="summary" id="summary"></div>
+      <label>Name<input name="name" required autocomplete="name"><small></small></label>
+      <label>Contact (10 digit mobile)<input name="phone" inputmode="numeric" maxlength="10" required autocomplete="tel"><small></small></label>
+      <label>Email<input name="email" type="email" required autocomplete="email"><small></small></label>
+      <label>Address (house name - building, landmark)<textarea name="address" rows="3" required autocomplete="street-address"></textarea><small></small></label>
+      <p class="addr-note">Without a proper address we can't deliver your shipment.</p>
+      <label>Pincode<input name="pincode" inputmode="numeric" maxlength="6" required autocomplete="postal-code"><small></small></label>
+      <div class="otp">
+        <div class="otp-head"><b>OTP verification</b><button type="button" class="btn-sm" id="sendOtp">Send OTP</button></div>
+        <div id="otpBox" hidden><div class="otp-row"><input name="otp" inputmode="numeric" maxlength="6" placeholder="6 digit code" autocomplete="one-time-code"><button type="button" class="btn-sm dark" id="verifyOtp">Verify</button></div></div>
+        <p class="otp-status" id="otpStatus" aria-live="polite"></p>
+      </div>
+      <label class="check"><input type="checkbox" name="video" checked> Also give me a live video check before dispatch</label>
+      <button class="btn block" type="submit">Place order (pay on delivery)</button>
+      <p class="note">We confirm your order on WhatsApp after you place it.</p>
+    </form>
+    <div class="done" id="done" hidden>
+      <div class="tick"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></div>
+      <h3>Order placed</h3>
+      <p id="doneMsg"></p>
+      <a class="btn block" id="doneWa" href="#" target="_blank" rel="noopener">Confirm on WhatsApp</a>
+      <button class="btn ghost block" id="doneClose">Keep shopping</button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

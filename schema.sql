@@ -1,0 +1,1 @@
+CREATE TABLE orders (id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT, phone TEXT, address TEXT, city TEXT, pincode TEXT, video INTEGER, items TEXT, total INTEGER, created_at TEXT, status TEXT DEFAULT 'new');
